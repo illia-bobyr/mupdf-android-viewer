@@ -36,9 +36,9 @@ synctarball: tarball
 		ghostscript.com:/var/www/mupdf.com/downloads/archive/mupdf-$(shell git describe --tags)-android-viewer-app-release.aab
 
 run: install
-	adb shell am start -n com.artifex.mupdf.viewer.app/.LibraryActivity
+	adb shell am start -n com.artifex.mupdf.viewer.app.dev/com.artifex.mupdf.viewer.app.LibraryActivity
 run-release: install-release
-	adb shell am start -n com.artifex.mupdf.viewer.app/.LibraryActivity
+	adb shell am start -n com.artifex.mupdf.viewer.app.dev/com.artifex.mupdf.viewer.app.LibraryActivity
 
 clean:
 	rm -rf .gradle build

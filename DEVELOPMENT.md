@@ -96,8 +96,23 @@ ABI, which is `arm64-v8a` for a Pixel:
 adb -d install app/build/outputs/apk/release/app-arm64-v8a-release.apk
 ```
 
-The official app is signed with a different key. Uninstall it from the phone
-first.
+## App ID and name
+
+The fork is called "Dev MuPDF" and has a blue icon instead of the orange one.
+Launchers cut off long names, so the name starts with the part that differs.
+
+The application ID is `com.artifex.mupdf.viewer.app.dev`. Android treats the
+fork as a separate app, so the official app can stay installed. The official
+app keeps receiving updates from the app store, which shows when upstream has a
+new release.
+
+Java packages keep their upstream names. Commands that name an activity
+therefore need the full class name:
+
+```fish
+adb shell am start \
+    -n com.artifex.mupdf.viewer.app.dev/com.artifex.mupdf.viewer.app.LibraryActivity
+```
 
 ## Nix package
 

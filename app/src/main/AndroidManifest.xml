@@ -3,7 +3,7 @@
 	android:installLocation="auto"
 	>
 	<application
-		android:label="MuPDF viewer"
+		android:label="Dev MuPDF"
 		android:icon="@drawable/ic_mupdf"
 		>
 		<activity
